@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component managing game state (welcome, playing, result) and coordinating between different game screens with Nepal cricket theme.",
+  "frontend/src/components/WelcomeScreen.tsx": "Welcome screen component displaying game title, rules, and start button with Nepal flag emojis and cricket-themed decorations.",
+  "frontend/src/components/GameScreen.tsx": "Interactive gameplay component handling 6-ball innings with bowl button, live score tracking, animated ball results, and commentary display.",
+  "frontend/src/components/ResultScreen.tsx": "Match result screen showing final scores comparison between Nepal and opponent with win/lose/draw states and play again functionality.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as the game requires no backend queries (all logic is frontend-based).",
+  "frontend/src/index.css": "Global styles with OKLCH color system including custom Nepal cricket theme colors (blue and red) and shake animation for wickets.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Nepal cricket theme colors and shake animation keyframes."
+}
